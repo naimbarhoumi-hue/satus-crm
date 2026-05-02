@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon site configurable</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1 id="site-title">Mon site</h1>
+      <p id="site-tagline">Bienvenue sur mon site dynamique.</p>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link active">Accueil</a>
+      <a href="admin.html" class="nav-link">CRM</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2 id="hero-heading">Titre de la page</h2>
+      <p id="hero-text">Ici, vous pouvez afficher un message personnalisé qui change selon la configuration.</p>
+      <div class="hero-card">
+        <strong>Contact :</strong>
+        <span id="site-contact">contact@monsite.com</span>
+      </div>
+    </section>
+
+    <section class="pages-panel">
+      <h2>Pages du site</h2>
+      <div id="page-links" class="page-links"></div>
+    </section>
+
+    <section class="content-cards">
+      <article class="card">
+        <h3>Configurer votre site</h3>
+        <p>Utilisez le CRM pour modifier le titre, le slogan, les couleurs, les pages et les contacts.</p>
+      </article>
+      <article class="card">
+        <h3>Export / Import</h3>
+        <p>Vous pouvez exporter la configuration et l’importer dans un autre environnement.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="footer-year"></span> Site configurable.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

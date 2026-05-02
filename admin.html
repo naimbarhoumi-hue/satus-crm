@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRM de configuration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>CRM Configuration</h1>
+      <p>Accédez au tableau de bord sécurisé pour gérer votre site.</p>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="admin.html" class="nav-link active">CRM</a>
+    </nav>
+  </header>
+
+  <main class="container admin-page">
+    <div class="admin-left">
+      <section class="form-panel">
+        <h2>Paramètres du site</h2>
+        <form id="config-form">
+          <label for="siteTitle">Titre du site</label>
+          <input type="text" id="siteTitle" name="siteTitle" placeholder="Mon site" />
+
+          <label for="siteTagline">Slogan</label>
+          <input type="text" id="siteTagline" name="siteTagline" placeholder="Bienvenue !" />
+
+          <label for="heroHeading">Titre de la page</label>
+          <input type="text" id="heroHeading" name="heroHeading" placeholder="Titre héroïque" />
+
+          <label for="heroText">Texte de présentation</label>
+          <textarea id="heroText" name="heroText" rows="4" placeholder="Décrivez votre site..."></textarea>
+
+          <label for="siteContact">Email de contact</label>
+          <input type="email" id="siteContact" name="siteContact" placeholder="contact@monsite.com" />
+
+          <label for="themeColor">Couleur principale</label>
+          <input type="color" id="themeColor" name="themeColor" value="#4a90e2" />
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Enregistrer</button>
+            <button type="button" id="resetConfig" class="btn secondary">Réinitialiser</button>
+          </div>
+        </form>
+        <div class="admin-actions">
+          <button id="logoutBtn" class="btn secondary">Se déconnecter</button>
+        </div>
+      </section>
+
+      <section class="pages-panel">
+        <div class="pages-panel-header">
+          <h2>Pages du site</h2>
+          <button id="addPage" class="btn secondary">Ajouter une page</button>
+        </div>
+        <div id="pagesList" class="pages-list"></div>
+
+        <div class="page-editor">
+          <h3 id="pageEditorTitle">Nouvelle page</h3>
+          <label for="pageTitle">Titre de la page</label>
+          <input type="text" id="pageTitle" placeholder="À propos" />
+
+          <label for="pageSlug">Slug</label>
+          <input type="text" id="pageSlug" placeholder="a-propos" />
+
+          <label>Contenu WYSIWYG</label>
+          <div class="wysiwyg-toolbar">
+            <button type="button" data-command="bold"><strong>B</strong></button>
+            <button type="button" data-command="italic"><em>I</em></button>
+            <button type="button" data-command="underline"><u>U</u></button>
+            <button type="button" data-command="insertUnorderedList">• Liste</button>
+            <button type="button" data-command="formatBlock" data-value="<h2>">H2</button>
+            <button type="button" data-command="createLink">Lien</button>
+          </div>
+          <div id="pageEditor" class="wysiwyg-editor" contenteditable="true" data-placeholder="Tapez le contenu de la page..."></div>
+
+          <div class="form-actions">
+            <button id="savePage" type="button" class="btn">Enregistrer la page</button>
+            <button id="cancelPage" type="button" class="btn secondary">Annuler</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="user-panel">
+        <h2>Utilisateurs CRM</h2>
+        <div id="usersList" class="pages-list"></div>
+
+        <div class="user-form">
+          <h3>Ajouter un utilisateur</h3>
+          <label for="newUsername">Nom d'utilisateur</label>
+          <input type="text" id="newUsername" placeholder="admin" />
+
+          <label for="newPassword">Mot de passe</label>
+          <input type="password" id="newPassword" placeholder="Mot de passe" />
+
+          <div class="form-actions">
+            <button id="addUser" type="button" class="btn">Ajouter utilisateur</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="preview-panel">
+      <h2>Aperçu et export/import</h2>
+      <div class="preview-box">
+        <p>Le CRM gère la configuration du site, les pages et les utilisateurs.</p>
+        <ul>
+          <li>Ajouter, modifier ou supprimer des pages</li>
+          <li>Éditer le contenu avec un éditeur WYSIWYG</li>
+          <li>Gérer les comptes CRM</li>
+          <li>Exporter ou importer la configuration JSON</li>
+        </ul>
+      </div>
+
+      <div class="import-export">
+        <button id="exportConfig" class="btn">Exporter la configuration</button>
+        <label for="importFile" class="btn secondary">Importer un fichier</label>
+        <input type="file" id="importFile" class="file-input" accept=".json" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>CRM sécurisé avec export/import et gestion multi-pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

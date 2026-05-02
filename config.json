@@ -1,0 +1,20 @@
+{
+  "siteTitle": "Mon site configurable",
+  "siteTagline": "Bienvenue sur mon site dynamique.",
+  "heroHeading": "Titre de la page",
+  "heroText": "Ici, vous pouvez afficher un message personnalisé qui change selon la configuration.",
+  "siteContact": "contact@monsite.com",
+  "themeColor": "#4a90e2",
+  "pages": [
+    {
+      "slug": "a-propos",
+      "title": "À propos",
+      "content": "Cette page est gérée par le CRM et présentée automatiquement sur le site."
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "content": "Ajoutez des pages personnalisées depuis le CRM pour décrire votre offre."
+    }
+  ]
+}
